@@ -1,6 +1,6 @@
 # Joshua Trommel
 
-I make apps under the name [Jaybulb](https://jaybulb.com): Mac, iPhone, iPad and the web, mostly SwiftUI and Cloudflare. Most are free or one dollar. Vancouver, BC.
+I make apps under the name [Jaybulb](https://jaybulb.com): Mac, iPhone, iPad and the web, mostly SwiftUI and Cloudflare. Free to download, with optional subscriptions inside. Vancouver, BC.
 
 ## A few of them
 
