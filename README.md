@@ -43,7 +43,7 @@ I make apps and games under the name [Jaybulb](https://jaybulb.com): Mac, iPhone
 - **[Gastown](https://gastown.jaybulb.com)**: a Vancouver colony game. Send a crew, build machines that run themselves, raise the Gastown Steam Clock.
 - **[Hamurapi](https://hamurapi.jaybulb.com)**: be king for ten years. The 1968 strategy game, rebuilt.
 - **[Coda](https://coda.jaybulb.com)**: here's the line, name the movie.
-- **[Mirage](https://mirage.jaybulb.com)**: a small desert platformer that runs inside Joshua Tree, a computer built from scratch.
+- **[Dowser](https://dowser.jaybulb.com)**: a small desert platformer about a borrowed walking stick and a town that is out of water.
 - **[Toroid](https://toroid.jaybulb.com)**: Conway's Game of Life on a board that wraps.
 
 ## Elsewhere
