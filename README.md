@@ -28,7 +28,7 @@ I make apps and games under the name [Jaybulb](https://jaybulb.com): Mac, iPhone
 - **[Pan](https://pan.jaybulb.com)**: a graphing calculator that feels like it belongs on your phone.
 - **[Plain](https://plain.jaybulb.com)**: a plain text editor.
 - **[Stormy](https://stormy.jaybulb.com)**: the forecast, and nothing else.
-- **[Secretary](https://secretary.jaybulb.com)**: a phone number that answers for you.
+- **[Millie](https://millie.jaybulb.com)**: a phone number that answers for you.
 - **[BC Garage Doors](https://bcgd.jaybulb.com)**: a new website for a garage door repair shop in Langley, BC.
 - **[Flamingo](https://flamingo.jaybulb.com)**: the unofficial GTA VI map, with every place in Leonida and all 91 missions.
 
